@@ -1,0 +1,6 @@
+{
+  "name": "Datics.co.uk",
+  "description": "UK-based data analytics, AI automation, and bespoke cloud software consultancy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
