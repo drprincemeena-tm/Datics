@@ -71,7 +71,7 @@ export function HeroSection({ onBookConsultation, onExploreServices }: HeroSecti
               {!imageError ? (
                 <>
                   <img
-                    src="/src/assets/images/hero_datics_architecture_1797546819090.jpg"
+                    src={`${import.meta.env.BASE_URL}src/assets/images/hero_datics_architecture_1797546819090.jpg`}
                     alt="Modern glass and dark steel technology consultancy headquarters in London at dusk"
                     referrerPolicy="no-referrer"
                     onError={() => setImageError(true)}

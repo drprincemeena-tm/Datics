@@ -15,7 +15,7 @@ export function AboutSection() {
               {!imageError ? (
                 <>
                   <img
-                    src="/src/assets/images/about_london_consultancy_1797546820471.jpg"
+                    src={`${import.meta.env.BASE_URL}src/assets/images/about_london_consultancy_1797546820471.jpg`}
                     alt="Datics senior engineering briefing room overlooking central London at dusk"
                     referrerPolicy="no-referrer"
                     onError={() => setImageError(true)}
