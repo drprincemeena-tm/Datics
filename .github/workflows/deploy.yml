@@ -1,3 +1,4 @@
+# GitHub Pages deployment workflow for Datics.co.uk
 name: Deploy Datics.co.uk to GitHub Pages
 
 on:
